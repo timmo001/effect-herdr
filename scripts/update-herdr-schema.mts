@@ -2,7 +2,7 @@ import * as NodeChildProcessSpawner from "@effect/platform-node-shared/NodeChild
 import * as NodeFileSystem from "@effect/platform-node-shared/NodeFileSystem";
 import * as NodePath from "@effect/platform-node-shared/NodePath";
 import * as NodeRuntime from "@effect/platform-node-shared/NodeRuntime";
-import { Api, layer as ghLayer } from "@timmo001/effect-gh";
+import { Api, Auth } from "@timmo001/effect-gh";
 import { Effect, FileSystem, Layer, Predicate, Schema } from "effect";
 import { fileURLToPath } from "node:url";
 import { format, resolveConfig } from "prettier";
@@ -11,9 +11,9 @@ import { format, resolveConfig } from "prettier";
 // at the tag, write it to `src/schema/herdr-api.schema.json` in the
 // repository's Prettier style, and record its protocol and the tag's commit
 // under `herdr` in `package.json`. `mise run tooling:refresh <tag>` runs this,
-// then regenerates the wire types. Both GitHub reads go through the `gh` CLI,
-// so it must be installed and authenticated (`gh auth login`, or `GH_TOKEN`
-// in automation).
+// then regenerates the wire types. Both GitHub reads use the token of the
+// account the `gh` CLI is signed in to, so it must be installed and
+// authenticated (`gh auth login`, or `GH_TOKEN` in automation).
 
 const repository = "herdrdev/herdr";
 
@@ -104,7 +104,7 @@ const updateSchema = Effect.gen(function* () {
   );
 });
 
-const gh = ghLayer({ timeout: "1 minute" }).pipe(
+const gh = Auth.layerFromGhCli({ timeout: "1 minute" }).pipe(
   Layer.provide(NodeChildProcessSpawner.layer),
   Layer.provide([NodeFileSystem.layer, NodePath.layer]),
 );
