@@ -62,7 +62,7 @@
     "@timmo001/effect-gh": "1.0.1",
     "@timmo001/oxlint-rules": "0.7.1",
     "@types/node": "26.6.11",
-    "effect": "4.1.7",
+    "effect": "4.2.0",
     "json-schema-to-typescript": "16.0.0",
     "oxlint": "1.96.0",
     "oxlint-tsgolint": "7.0.2009",
