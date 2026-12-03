@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Use",
+      "description": "Talk to Herdr's socket API from Effect code with @timmo001/effect-herdr.",
+      "skills": ["effect-herdr"]
+    }
+  ]
+}
