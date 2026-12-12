@@ -57,7 +57,7 @@
     "effect": "^4.1.7"
   },
   "devDependencies": {
-    "@effect/tsgo": "0.74.1",
+    "@effect/tsgo": "0.77.1",
     "@oxlint/plugins": "1.96.0",
     "@timmo001/effect-gh": "1.0.1",
     "@timmo001/oxlint-rules": "0.7.1",
