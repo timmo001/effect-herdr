@@ -34,7 +34,7 @@ jobs:
     permissions:
       contents: read
       id-token: write
-    uses: timmo001/workflows/.github/workflows/publish-npm-package.yml@959c3945ed9a26f2728c77683a8d42b1d51b5347 # 20261201.0
+    uses: timmo001/workflows/.github/workflows/publish-npm-package.yml@1bd72d10cf6e0cee9a3f4dccd8b7690e9eb9212f # 20261223.0
     with:
       bun-version: ${{ needs.tools.outputs.bun }}
       node-version: ${{ needs.tools.outputs.node }}
@@ -45,7 +45,7 @@ jobs:
     permissions:
       contents: read
       id-token: write
-    uses: timmo001/workflows/.github/workflows/publish-jsr-package.yml@959c3945ed9a26f2728c77683a8d42b1d51b5347 # 20261201.0
+    uses: timmo001/workflows/.github/workflows/publish-jsr-package.yml@1bd72d10cf6e0cee9a3f4dccd8b7690e9eb9212f # 20261223.0
     with:
       bun-version: ${{ needs.tools.outputs.bun }}
       check-command: bun run --parallel --no-exit-on-error check build
