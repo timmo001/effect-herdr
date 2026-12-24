@@ -19,6 +19,8 @@ bun run example -- examples/multi-agent-idea-lab.ts "Design a safer release work
 
 The `example` script builds the package before running the selected TypeScript file. All examples
 are also compiled by `bun run check:examples` and the repository-wide `bun run check` gate.
+`tsconfig.json` here points the package import at `src`, so linting doesn't read `dist` while a
+build is writing it.
 
 ## Use cases
 
