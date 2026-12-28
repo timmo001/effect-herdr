@@ -51,7 +51,7 @@
   },
   "dependencies": {
     "@effect/platform-node-shared": "4.2.2",
-    "ajv": "8.20.0"
+    "ajv": "8.21.0"
   },
   "peerDependencies": {
     "effect": "^4.1.7"
