@@ -27,6 +27,7 @@
   },
   "files": [
     "src",
+    "!src/tsconfig.json",
     "dist",
     "README.md",
     "LICENSE"
