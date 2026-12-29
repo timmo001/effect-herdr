@@ -345,6 +345,10 @@ export type ResponseResult =
       type: "config_reload";
       [k: string]: unknown;
     }
+  /**
+   * Acknowledgement for the client-shell surface interest lease. This method is new on the
+   * endpoint protocol, so its revision-bearing result can establish an activation floor.
+   */
   | {
       active: boolean;
       projection_revision: number;
@@ -612,6 +616,8 @@ export type IntegrationTarget =
 export type PluginActionContext = "global" | "workspace" | "tab" | "pane" | "selection";
 export type PluginPlatform = "linux" | "macos" | "windows";
 export type PopupSize = number | string;
+export type PluginPanePlacement = "overlay" | "popup" | "split" | "tab" | "zoomed";
+export type PluginSourceKind = "local" | "github";
 export type PluginCommandStatus = "running" | "succeeded" | "failed";
 export type ConfigReloadStatus = "applied" | "partial" | "failed";
 
@@ -1014,7 +1020,7 @@ export interface PluginManifestPane {
   description?: string | null;
   height?: PopupSize | null;
   id: string;
-  placement?: "overlay" | "popup" | "split" | "tab" | "zoomed";
+  placement?: PluginPanePlacement;
   platforms?: PluginPlatform[] | null;
   title: string;
   width?: PopupSize | null;
@@ -1022,7 +1028,7 @@ export interface PluginManifestPane {
 }
 export interface PluginSourceInfo {
   installed_unix_ms?: number | null;
-  kind?: "local" | "github";
+  kind?: PluginSourceKind;
   managed_path?: string | null;
   owner?: string | null;
   repo?: string | null;

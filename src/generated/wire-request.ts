@@ -517,6 +517,7 @@ export type Request = {
 );
 export type ToastHerdrPosition = "top-left" | "top-right" | "bottom-left" | "bottom-right";
 export type NotificationShowSound = "none" | "done" | "request";
+export type ReadFormat = "text" | "ansi";
 export type ReadSource = "visible" | "recent" | "recent_unwrapped" | "detection";
 export type AgentViewFilter =
   | {
@@ -583,8 +584,10 @@ export type AgentViewBuiltinSortField =
   | "agent"
   | "seen"
   | "state_change_seq";
+export type AgentViewSortOrder = "asc" | "desc";
 export type AgentStatus = "idle" | "working" | "blocked" | "done" | "unknown";
 export type SplitDirection = "right" | "down";
+export type PaneRightClickTarget = "herdr" | "pane";
 export type PaneDirection = "left" | "right" | "up" | "down";
 export type PaneMoveDestination =
   | {
@@ -607,6 +610,7 @@ export type PaneMoveDestination =
       type: "new_workspace";
       [k: string]: unknown;
     };
+export type PaneZoomMode = "toggle" | "on" | "off";
 export type LayoutNode =
   | {
       command?: string[] | null;
@@ -639,7 +643,6 @@ export type PaneCopyMotion =
   | "previous_paragraph"
   | "next_paragraph";
 export type PaneCopySearchDirection = "forward" | "backward";
-export type PaneRightClickTarget = "herdr" | "pane";
 export type PaneAgentState = "idle" | "working" | "blocked" | "unknown";
 export type Subscription =
   | {
@@ -890,6 +893,7 @@ export type IntegrationTarget =
   | "mastracode"
   | "antigravity_cli"
   | "grok";
+export type PluginSourceKind = "local" | "github";
 export type PopupSize = number | string;
 export type PluginPanePlacement = "overlay" | "popup" | "split" | "tab" | "zoomed";
 
@@ -1078,7 +1082,7 @@ export interface AgentTarget {
   [k: string]: unknown;
 }
 export interface AgentReadParams {
-  format?: "text" | "ansi";
+  format?: ReadFormat;
   lines?: number | null;
   source: ReadSource;
   strip_ansi?: boolean;
@@ -1104,7 +1108,7 @@ export interface AgentViewSetParams {
 }
 export interface AgentViewSort {
   field: AgentViewSortField;
-  order?: "asc" | "desc";
+  order?: AgentViewSortOrder;
   [k: string]: unknown;
 }
 export interface AgentViewClearParams {
@@ -1147,7 +1151,7 @@ export interface PaneSplitParams {
   };
   focus?: boolean;
   ratio?: number | null;
-  right_click?: "herdr" | "pane";
+  right_click?: PaneRightClickTarget;
   target_pane_id?: string | null;
   workspace_id?: string | null;
   [k: string]: unknown;
@@ -1166,7 +1170,7 @@ export interface PaneMoveParams {
   [k: string]: unknown;
 }
 export interface PaneZoomParams {
-  mode?: "toggle" | "on" | "off";
+  mode?: PaneZoomMode;
   pane_id?: string | null;
   [k: string]: unknown;
 }
@@ -1291,7 +1295,7 @@ export interface PaneSendInputParams {
   [k: string]: unknown;
 }
 export interface PaneReadParams {
-  format?: "text" | "ansi";
+  format?: ReadFormat;
   lines?: number | null;
   pane_id: string;
   source: ReadSource;
@@ -1396,7 +1400,7 @@ export interface PluginLinkParams {
 }
 export interface PluginSourceInfo {
   installed_unix_ms?: number | null;
-  kind?: "local" | "github";
+  kind?: PluginSourceKind;
   managed_path?: string | null;
   owner?: string | null;
   repo?: string | null;
