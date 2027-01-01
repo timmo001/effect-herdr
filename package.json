@@ -60,7 +60,7 @@
   "devDependencies": {
     "@effect/tsgo": "0.81.1",
     "@oxlint/plugins": "1.100.0",
-    "@timmo001/effect-gh": "1.0.2",
+    "@timmo001/effect-gh": "1.1.0",
     "@timmo001/oxlint-rules": "0.7.1",
     "@types/node": "26.6.12",
     "effect": "4.2.3",
