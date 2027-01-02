@@ -15,7 +15,7 @@
         "@timmo001/oxlint-rules": "0.7.1",
         "@types/node": "26.6.12",
         "effect": "4.2.3",
-        "json-schema-to-typescript": "17.0.2",
+        "json-schema-to-typescript": "18.5.0",
         "oxlint": "1.100.0",
         "oxlint-tsgolint": "7.1.2000",
         "prettier": "3.10.3",
@@ -32,8 +32,6 @@
     "@effect/tsgo",
   ],
   "packages": {
-    "@apidevtools/json-schema-ref-parser": ["@apidevtools/json-schema-ref-parser@16.1.10", "", { "dependencies": { "js-yaml": "^5.6.0" }, "peerDependencies": { "@types/json-schema": "^7.0.15" } }, "sha512-d8161ol/ZXd4Fl3PEZAao9xLq5GrJlflFNmgQ7AQpHoWQu/Exx9yYgmgH2OkK9gRg/dUT3ZAoA2Q+aHU3Hz7iA=="],
-
     "@effect/platform-node-shared": ["@effect/platform-node-shared@4.2.3", "", { "dependencies": { "@types/ws": "^8.18.2", "ws": "^8.23.1" }, "peerDependencies": { "effect": "^4.2.3" } }, "sha512-fjg+9pUEB6X5c7LkWFNfah+g538nZa7t5dYcVCI4e/DGUn+MhARSEjx49lTtRDKzYn1RtvPZg0PG0vHxF86c+g=="],
 
     "@effect/tsgo": ["@effect/tsgo@0.81.1", "", { "optionalDependencies": { "@effect/tsgo-darwin-arm64": "0.81.1", "@effect/tsgo-darwin-x64": "0.81.1", "@effect/tsgo-linux-arm": "0.81.1", "@effect/tsgo-linux-arm64": "0.81.1", "@effect/tsgo-linux-x64": "0.81.1", "@effect/tsgo-win32-arm64": "0.81.1", "@effect/tsgo-win32-x64": "0.81.1" }, "bin": { "effect-tsgo": "dist/effect-tsgo.cjs" } }, "sha512-liAZwhn4FL0bZhk1okjYGDxD37Wl1iZwdH+z/7F1PMwqOTW+CkRP1My5/5sDs5OwNLYJa2oSPemOQJSxVIgH4Q=="],
@@ -158,8 +156,6 @@
 
     "@types/json-schema": ["@types/json-schema@7.0.15", "", {}, "sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA=="],
 
-    "@types/lodash": ["@types/lodash@4.17.28", "", {}, "sha512-2iP9dTMtHQOGZq086o7CyIVz5h3hCS7xqG1dZg3hfbxqcB5/ZaFD+vOp9ebR8YlbCQr84OQjBiv/qgITjHSrYA=="],
-
     "@types/node": ["@types/node@26.6.12", "", { "dependencies": { "undici-types": "~8.9.0" } }, "sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg=="],
 
     "@types/ws": ["@types/ws@8.18.2", "", { "dependencies": { "@types/node": "*" } }, "sha512-67MQl+fpWKVTT1NYdnmo3U4sc/xPo/zQBncVnI74qmQa0z/b+1g6iYqNmGCPbxO+zz2aklb08a0oHfegiVd0/w=="],
@@ -240,7 +236,7 @@
 
     "js-yaml": ["js-yaml@5.6.1", "", { "dependencies": { "argparse": "^3.0.3" }, "bin": { "js-yaml": "bin/js-yaml.mjs" } }, "sha512-4JvNA7WykflevZVCbqF7eXF6rlAf6MJnjaHtglP4ZL5IILblKtqDvlrQPoGZ9UayRXn+C8SRMCMj7YV7YJlPrw=="],
 
-    "json-schema-to-typescript": ["json-schema-to-typescript@17.0.2", "", { "dependencies": { "@apidevtools/json-schema-ref-parser": "^16.0.2", "@types/json-schema": "^7.0.15", "@types/lodash": "^4.17.25", "js-yaml": "^5.4.1", "lodash": "^4.18.1", "minimist": "^1.2.8", "prettier": "^3.9.6", "tinyglobby": "^0.2.17" }, "bin": { "json2ts": "dist/src/cli.js" } }, "sha512-qFGDQBaOLB+/gcCrtG4NkNHRYlbSZxtQFE80wDQMuqhRn/wI/B7oXGvKAFSbdRdQM3hIlRRiCzXj1wJz4ZHRWg=="],
+    "json-schema-to-typescript": ["json-schema-to-typescript@18.5.0", "", { "dependencies": { "@types/json-schema": "^7.0.15", "js-yaml": "^5.4.1", "minimist": "^1.2.8", "picomatch": "^4.0.4", "tinyglobby": "^0.2.17" }, "bin": { "json2ts": "dist/src/cli.js", "json-schema-to-typescript": "dist/src/cli.js" } }, "sha512-u3SzBYiW53FsEO/4iwDmMmIEHTXg0/uX5pE/7roimAB3SavTlrPqRSKrWyB+Hbm1FRnoRYTSeT8dMGBf/1bLaQ=="],
 
     "json-schema-traverse": ["json-schema-traverse@1.0.0", "", {}, "sha512-NM8/P9n3XjXhIZn1lLhkFaACTOURQXjWhV4BA/RnOv8xvgqtqpAX9IO4mRQxSx1Rlo4tqzeqb0sOlruaOy3dug=="],
 
@@ -267,8 +263,6 @@
     "lightningcss-win32-arm64-msvc": ["lightningcss-win32-arm64-msvc@1.33.0", "", { "os": "win32", "cpu": "arm64" }, "sha512-1K+MPfLSFVpphzpdbfkhlWk6wBrTObBzS2T6db10PNOZgR9GoVsAWzwNyuhUYYbTp23j+4RrncfujZ4uAzXvwA=="],
 
     "lightningcss-win32-x64-msvc": ["lightningcss-win32-x64-msvc@1.33.0", "", { "os": "win32", "cpu": "x64" }, "sha512-OlEICDx/Xl0FqSp4bry8zFnCvGpig3Gl4gCquvYwHuqJKEC1+n9NgDniFvqHGmMv1ZkqDJrDqKKSykTDX+ehuA=="],
-
-    "lodash": ["lodash@4.18.1", "", {}, "sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q=="],
 
     "magic-string": ["magic-string@1.5.3", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.6.0" } }, "sha512-0sEF9Kk18C0lziFk/Dkn8b3q4pCSNp19gNJeWY1FfjMFAjIgq/PgGCq9qzwoTRSVNRkR+lNG0lM7wnsncgmB1w=="],
 

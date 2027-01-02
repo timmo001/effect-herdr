@@ -64,7 +64,7 @@
     "@timmo001/oxlint-rules": "0.7.1",
     "@types/node": "26.6.12",
     "effect": "4.2.3",
-    "json-schema-to-typescript": "17.0.2",
+    "json-schema-to-typescript": "18.5.0",
     "oxlint": "1.100.0",
     "oxlint-tsgolint": "7.1.2000",
     "prettier": "3.10.3",
